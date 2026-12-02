@@ -1,0 +1,24 @@
+{
+	"require": {
+	},
+	"require-dev": {
+        "glpi-project/tools": "^0.7.5",
+        "squizlabs/php_codesniffer": "^3.7"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "platform": {
+            "php": "8.3.0"
+        },
+        "sort-packages": true,
+        "allow-plugins": {
+            "phpstan/extension-installer": true
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "GlpiPlugin\\Stamp\\": "src/",
+            "CustomPHPStanRules\\": "tools/phpstan/rules/"
+        }
+    }
+}
