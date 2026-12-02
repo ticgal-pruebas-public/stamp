@@ -35,7 +35,7 @@ use Glpi\Plugin\Hooks;
 use GlpiPlugin\Stamp\Header;
 use GlpiPlugin\Stamp\Settings;
 
-define('PLUGIN_STAMP_VERSION', '1.0.0-beta5');
+define('PLUGIN_STAMP_VERSION', '1.0.0-beta6');
 
 function plugin_version_stamp(): array
 {

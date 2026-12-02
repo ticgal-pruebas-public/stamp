@@ -1,6 +1,10 @@
 # Changelog
 <!-- changelog-format: 2 -->
 
+## [1.0.0-beta6]
+
+- Prueba de fallo en el repo publico y reanudacion con `Re-run failed jobs`.
+
 ## [1.0.0-beta5]
 
 - Prueba del workflow unificado: el mismo tarball va a la release privada y al borrador publico.
@@ -8,7 +12,7 @@
 
 ## [Unreleased]
 
-*Working version: 1.0.0-beta5.*
+*Working version: 1.0.0-beta6.*
 
 ### Features
 
