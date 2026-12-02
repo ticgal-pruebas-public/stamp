@@ -3,10 +3,11 @@
 
 ## [Unreleased]
 
-*Working version: 1.0.0-beta1.*
+*Working version: 1.0.0-beta2.*
 
 ### Features
 
+- Test entry for the release pipeline: merging to main now publishes the package to the public repository as a draft release.
 - Stamp now works on GLPI 11 (11.0.9 or later) as well as GLPI 12.
 - Stamp is now available in Galician, Spanish, French and Portuguese.
 - The README now credits Olivier Moron's Watermark plugin as Stamp's inspiration and explains how Stamp's approach differs.
