@@ -1,9 +1,14 @@
 # Changelog
 <!-- changelog-format: 2 -->
 
+## [1.0.0-beta5]
+
+- Prueba del workflow unificado: el mismo tarball va a la release privada y al borrador publico.
+- Las notas de la release salen de esta seccion del changelog.
+
 ## [Unreleased]
 
-*Working version: 1.0.0-beta3.*
+*Working version: 1.0.0-beta5.*
 
 ### Features
 
