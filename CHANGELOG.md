@@ -1,6 +1,10 @@
 # Changelog
 <!-- changelog-format: 2 -->
 
+## [1.0.0-beta.8]
+
+- Prueba del formato de version `beta.N` (tag, notas, GLPI y borrador publico).
+
 ## [1.0.0-beta7]
 
 - Prueba del workflow unificado con subida a GLPI (runner local, GLPI 12).
@@ -16,7 +20,7 @@
 
 ## [Unreleased]
 
-*Working version: 1.0.0-beta7.*
+*Working version: 1.0.0-beta.8.*
 
 ### Features
 
