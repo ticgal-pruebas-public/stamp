@@ -1,6 +1,10 @@
 # Changelog
 <!-- changelog-format: 2 -->
 
+## [1.0.0-beta7]
+
+- Prueba del workflow unificado con subida a GLPI (runner local, GLPI 12).
+
 ## [1.0.0-beta6]
 
 - Prueba de fallo en el repo publico y reanudacion con `Re-run failed jobs`.
@@ -12,7 +16,7 @@
 
 ## [Unreleased]
 
-*Working version: 1.0.0-beta6.*
+*Working version: 1.0.0-beta7.*
 
 ### Features
 
